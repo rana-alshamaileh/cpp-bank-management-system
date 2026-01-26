@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+
+# Compiled / intermediate files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.idb
+
+# IntelliSense / VS cache
+ipch/
+*.VC.db
+*.VC.opendb
+0
